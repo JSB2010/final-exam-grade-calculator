@@ -2,7 +2,7 @@
   "name": "finals-calc",
   "version": "2.0.0",
   "description": "FinalsCalc helps students calculate what they need on their final exams to achieve their target grades.",
-  "author": "Jacob Barkin <jacobsamuelbarkin@gmail.com>",
+  "author": "Jacob Barkin",
   "homepage": "https://jacobbarkin.com",
   "repository": {
     "type": "git",
